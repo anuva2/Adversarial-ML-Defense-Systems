@@ -11,7 +11,7 @@ pipeline {
 
         stage('Setup Environment') {
             steps {
-                bat 'npm install'
+                bat 'cd loginpage && npm install'
             }
         }
 

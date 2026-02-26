@@ -13,7 +13,7 @@ services:
 
   # ── Node.js App ──
   app:
-    build: .
+    build: ./loginpage
     container_name: loginpage-app
     restart: unless-stopped
     ports:
